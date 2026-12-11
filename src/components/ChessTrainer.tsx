@@ -109,7 +109,7 @@ export const ChessTrainer: React.FC<ChessTrainerProps> = ({
   });
   const [firstTryWrong, setFirstTryWrong] = useState<boolean>(false);
   const [hintShown, setHintShown] = useState<boolean>(false);
-  const [useFigurines, setUseFigurines] = useState<boolean>(true);
+  const [useFigurines, setUseFigurines] = useState<boolean>(false);
   const [puzzleElapsed, setPuzzleElapsed] = useState<number>(0);
   const [lastMoveSquares, setLastMoveSquares] = useState<{ from: string; to: string } | null>(null);
 
