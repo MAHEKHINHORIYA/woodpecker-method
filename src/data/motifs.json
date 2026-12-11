@@ -1,0 +1,184 @@
+[
+  {
+    "id": 1,
+    "category": "Threats",
+    "name": "Shutting in",
+    "title": "Carl Hamppe – Wilhelm Steinitz, Vienna 1860",
+    "fen": "r6r/1pp3k1/1b6/p2P1p2/P1N1pn2/2P2PP1/BP5P/4RR1K b - - 0 1",
+    "moves": [
+      "Rxh2+",
+      "Kxh2",
+      "Rh8#"
+    ],
+    "solution": "30...Rxh2+! 31.Kxh2 Rh8 mate. Black would have been lost without this resource.",
+    "summary": "Driving or trapping the enemy king into a mating net along opened lines."
+  },
+  {
+    "id": 2,
+    "category": "Threats",
+    "name": "The Magnet",
+    "title": "Iivo Nei – Tigran Petrosian, Moscow 1960",
+    "fen": "3r1n1k/3P3p/pp3q2/2pQp3/P1P3B1/3b2R1/1P5P/6K1 w - - 0 1",
+    "moves": [
+      "Qg8+"
+    ],
+    "solution": "33.Qg8+! Kxg8 34.Be6+ Kh8 35.Rg8 mate.",
+    "summary": "Using a sacrifice to lure an enemy king or defending piece onto a fatal square."
+  },
+  {
+    "id": 3,
+    "category": "Threats",
+    "name": "Opening Files, Ranks or Diagonals",
+    "title": "Josef Noa – Wilhelm Steinitz, London 1883",
+    "fen": "r2qkb1r/2p2pp1/p1npb2p/1p6/2P1P3/1BQ1B3/PP3PPP/RN2K2R b KQkq - 0 1",
+    "moves": [
+      "d5"
+    ],
+    "solution": "12...d5! opens up for the bishop to land on b4, and wins a pawn to start with.",
+    "summary": "Clearing obstructions or sacrificing material to unleash long-range pieces."
+  },
+  {
+    "id": 4,
+    "category": "Threats",
+    "name": "Removing the Defender",
+    "title": "Max Euwe – Nicolaas Cortlever, Amsterdam 1954",
+    "fen": "4rrk1/pp2p3/2pqP1p1/4Rp1p/P2P1n1P/6Q1/1P3PP1/1N1R2K1 b - - 0 1",
+    "moves": [
+      "Qxe5",
+      "dxe5",
+      "Ne2+",
+      "Kh2",
+      "Nxg3"
+    ],
+    "solution": "25...Qxe5! 26.dxe5 Ne2+ 27.Kh2 Nxg3 Black wins material.",
+    "summary": "Eliminating, deflecting, or distracting the piece guarding a key square or tactical target."
+  },
+  {
+    "id": 5,
+    "category": "Threats",
+    "name": "Gain of Tempo",
+    "title": "Mikhail Tal – Rico Mascarinas, Lvov 1981",
+    "fen": "4r1k1/4b1n1/1q3rP1/p2p1p2/1p3B2/5NN1/PPPQ1P2/1K5R w - - 0 1",
+    "moves": [
+      "Bc7",
+      "Qxc7",
+      "Rh8+",
+      "Kxh8",
+      "Qh6+",
+      "Kg8",
+      "Qh7+",
+      "Kf8",
+      "Qh8#"
+    ],
+    "solution": "28.Bc7! The bishop moves with tempo and clears the way for the queen. 28...Qxc7 29.Rh8+! Kxh8 30.Qh6+ Kg8 31.Qh7+ Kf8 32.Qh8 mate.",
+    "summary": "Creating an urgent threat or interference move that wins time before the opponent can consolidate."
+  },
+  {
+    "id": 6,
+    "category": "Threats",
+    "name": "Discovered Attack",
+    "title": "Joseph Blackburne – Wilhelm Steinitz, Vienna 1882",
+    "fen": "3b1rk1/1b1q2pp/5pn1/1p2rN2/2p1p3/2P1B2Q/1PB2PPP/R5K1 w - - 0 1",
+    "moves": [
+      "Nh6+",
+      "gxh6",
+      "Qxd7"
+    ],
+    "solution": "25.Nh6+ gxh6 26.Qxd7 Black resigned a move later.",
+    "summary": "Moving one piece out of the way to reveal an attack from a rook, bishop, or queen behind it."
+  },
+  {
+    "id": 7,
+    "category": "Threats",
+    "name": "Fork",
+    "title": "Wilhelm Steinitz – Johannes Minckwitz, Baden-Baden 1870",
+    "fen": "r3k2r/p1ppbppp/1pn1q3/4P3/2BP2n1/5NB1/1PP1Q1PP/R4K1R b kq - 0 1",
+    "moves": [
+      "Qxc4",
+      "Qxc4",
+      "Ne3+",
+      "Ke2",
+      "Nxc4"
+    ],
+    "solution": "18...Qxc4! 0–1 White resigned, as 19.Qxc4 Ne3+ followed by 20...Nxc4 recaptures the queen, leaving Black a piece up.",
+    "summary": "Attacking two or more enemy targets simultaneously with a single piece."
+  },
+  {
+    "id": 8,
+    "category": "Threats",
+    "name": "Pin",
+    "title": "Wilhelm Steinitz – Serafino Dubois, London (6) 1862",
+    "fen": "r2q1rk1/pppb1ppp/3b4/6P1/4Pp2/2N4P/PPPQBP2/2KR3R w - - 0 1",
+    "moves": [
+      "e5"
+    ],
+    "solution": "After 14.Bxf4! exf4, 15.e5 wins one of the bishops because the d6-bishop is pinned.",
+    "summary": "Exploiting a piece immobilized because moving it exposes a more valuable piece behind it."
+  },
+  {
+    "id": 9,
+    "category": "Defensive Tactics",
+    "name": "Lifeline",
+    "title": "Max Euwe – H.V. von Hartingsvelt, Amsterdam 1922",
+    "fen": "7r/pp1br2B/8/2k1Pp2/2p5/7R/PPP3P1/2K4R w - - 0 1",
+    "moves": [
+      "Bxf5",
+      "Rxh3",
+      "Bxh3"
+    ],
+    "solution": "25.Bxf5! Rxh3 26.Bxh3 White has won a pawn since the bishop is saved by a lifeline.",
+    "summary": "A subtle tactical escape or intermediate trade that rescues an apparently trapped or hanging piece."
+  },
+  {
+    "id": 10,
+    "category": "Defensive Tactics",
+    "name": "Counter-threat",
+    "title": "Jose Raul Capablanca – Rasmussen, Copenhagen (simul) 1911",
+    "fen": "2q4k/5Qp1/4B2p/p1p5/1P6/6PK/r4P1P/8 b - - 0 1",
+    "moves": [
+      "Rxf2",
+      "Qxf2",
+      "Qxe6+"
+    ],
+    "solution": "35...Rxf2! This defends against the double threat and after 36.Qxf2 Qxe6+ Black reaches a queen ending with two extra pawns and a safe king.",
+    "summary": "Neutralizing an opponent's attack by creating an equally strong or stronger threat of your own."
+  },
+  {
+    "id": 11,
+    "category": "Special Themes",
+    "name": "Stalemate",
+    "title": "Zoltan Ribli – Boris Spassky, Montpellier 1985",
+    "fen": "7k/8/7P/6K1/6Q1/6P1/7q/8 b - - 0 1",
+    "moves": [
+      "Qxh6+"
+    ],
+    "solution": "85...Qxh6+! Black draws, since 86.Kxh6 is stalemate.",
+    "summary": "Sacrificing or forcing a capture to leave the defending king with no legal moves while not in check."
+  },
+  {
+    "id": 12,
+    "category": "Special Themes",
+    "name": "Pawn promotion",
+    "title": "Dmitry Gurevich – Alexander Khalifman, Moscow (rapid) 1992",
+    "fen": "b5k1/p4p2/2P1nnp1/4N3/P2R3p/4N1P1/1r2PP1P/6K1 w - - 0 1",
+    "moves": [
+      "Rd8+",
+      "Nxd8",
+      "c7"
+    ],
+    "solution": "29.Rd8+! Nxd8 30.c7 and Black cannot protect both promotion squares.",
+    "summary": "Using deflections or interference so an advanced pawn cannot be stopped from queening."
+  },
+  {
+    "id": 13,
+    "category": "Special Themes",
+    "name": "Zugzwang",
+    "title": "Robert Fischer – Mark Taimanov, Vancouver (2) 1971",
+    "fen": "8/8/5K1P/5Bn1/5k2/8/8/8 w - - 0 1",
+    "moves": [
+      "Kg6"
+    ],
+    "solution": "87.Kg6 Black is in zugzwang and has to allow the pawn to promote.",
+    "summary": "Putting the opponent in a position where every legal move fatally worsens their game."
+  }
+]
